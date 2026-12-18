@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tab Tide settings</title>
+    <link rel="stylesheet" href="../ui/theme.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <section class="setting">
+        <label for="unloadAfterMinutes">Unload tabs unused for</label>
+        <select id="unloadAfterMinutes" data-setting="unloadAfterMinutes"></select>
+        <p class="muted">
+          Unloaded tabs stay where they are and reload fresh when you click them. Applies to pinned
+          and unpinned tabs.
+        </p>
+      </section>
+
+      <section class="setting">
+        <label for="resetPinnedAfterMinutes">Send pinned tabs back to their home page after</label>
+        <select id="resetPinnedAfterMinutes" data-setting="resetPinnedAfterMinutes"></select>
+        <p class="muted">
+          A pinned tab's home page is the page it was on when you pinned it. To change it, open the
+          page in that tab and use the toolbar button.
+        </p>
+      </section>
+
+      <section class="setting">
+        <label for="archiveAfterMinutes">Archive unpinned tabs unused for</label>
+        <select id="archiveAfterMinutes" data-setting="archiveAfterMinutes"></select>
+        <p class="muted">
+          Archived tabs are closed and listed under the toolbar button, where you can search and
+          reopen them. Empty new-tab pages are just closed.
+        </p>
+      </section>
+
+      <section class="setting">
+        <label for="excludedHosts">Never unload, reset or archive tabs from these sites</label>
+        <textarea
+          id="excludedHosts"
+          rows="4"
+          spellcheck="false"
+          placeholder="music.youtube.com&#10;meet.google.com"
+        ></textarea>
+        <p class="muted">One site per line. Subdomains are included.</p>
+      </section>
+
+      <section class="note muted">
+        Tabs are always left alone while they are open in front of you, playing audio, using your
+        camera, microphone or screen, or shown in a split view. Firefox also refuses to unload pages
+        with unsaved changes, and such tabs are never reset.
+      </section>
+
+      <p id="saved" class="saved" role="status" aria-live="polite"></p>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

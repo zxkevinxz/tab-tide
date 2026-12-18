@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tab Tide</title>
+    <link rel="stylesheet" href="../ui/theme.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <h1>Tab Tide</h1>
+      <button id="open-settings" class="icon-button" title="Settings" aria-label="Settings">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path
+            d="M6.9 1.5h2.2l.4 1.9c.4.1.8.3 1.1.5l1.6-1 1.6 1.6-1 1.6c.2.4.4.7.5 1.1l1.9.4v2.2l-1.9.4c-.1.4-.3.8-.5 1.1l1 1.6-1.6 1.6-1.6-1c-.4.2-.7.4-1.1.5l-.4 1.9H6.9l-.4-1.9c-.4-.1-.8-.3-1.1-.5l-1.6 1-1.6-1.6 1-1.6c-.2-.4-.4-.7-.5-1.1L.8 9.1V6.9l1.9-.4c.1-.4.3-.8.5-1.1l-1-1.6 1.6-1.6 1.6 1c.4-.2.7-.4 1.1-.5z"
+          />
+          <circle cx="8" cy="8" r="2.2" />
+        </svg>
+      </button>
+    </header>
+
+    <section id="pinned-card" class="card" hidden>
+      <div class="card-label">Pinned tab home</div>
+      <div id="pinned-home" class="home-url"></div>
+      <p id="pinned-status" class="muted"></p>
+      <div class="actions">
+        <button id="go-home" class="primary">Go to home page</button>
+        <button id="set-home">Make this page home</button>
+      </div>
+    </section>
+
+    <div class="tools">
+      <button id="unload-now">Unload background tabs</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <section class="archive">
+      <div class="section-head">
+        <h2>Archive <span id="archive-count" class="count"></span></h2>
+        <button id="clear-archive" class="link-button" hidden>Clear all</button>
+      </div>
+      <input id="search" type="search" placeholder="Search archived tabs" autocomplete="off" />
+      <div id="archive-list" class="archive-list"></div>
+      <p id="archive-empty" class="muted empty" hidden></p>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

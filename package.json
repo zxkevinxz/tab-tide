@@ -1,0 +1,19 @@
+{
+  "name": "tab-tide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arc-style tab handling for Zen Browser",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:zen": "node scripts/browser-smoke.mjs",
+    "test:firefox": "node scripts/browser-smoke.mjs --firefox",
+    "lint": "web-ext lint --source-dir extension",
+    "build": "web-ext build --source-dir extension --artifacts-dir dist --filename tab-tide-{version}.xpi --overwrite-dest",
+    "start": "web-ext run --source-dir extension --firefox \"/Applications/Zen Browser.app/Contents/MacOS/zen\"",
+    "submit": "web-ext sign --channel listed --amo-metadata amo-metadata.json --source-dir extension --artifacts-dir dist --approval-timeout 0"
+  },
+  "devDependencies": {
+    "web-ext": "^8.0.0"
+  }
+}

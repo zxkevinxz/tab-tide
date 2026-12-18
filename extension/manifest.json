@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Tide",
+  "version": "1.0.0",
+  "description": "Arc-style tab handling for Zen and Firefox: idle tabs unload, pinned tabs return to their home page, and old tabs move to a searchable archive.",
+  "homepage_url": "https://github.com/zxkevinxz/tab-tide",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": ["tabs", "tabGroups", "sessions", "alarms", "storage", "cookies"],
+  "background": {
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Tab Tide",
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon.svg"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false
+  },
+  "commands": {
+    "unload-background-tabs": {
+      "description": "Unload all background tabs"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-tide@zxkevinxz.github.io",
+      "strict_min_version": "139.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}

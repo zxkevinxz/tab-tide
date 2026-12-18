@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "en-US": "Arc-style tab handling for Zen and Firefox: idle tabs unload, pinned tabs return to their home page, and old tabs move to a searchable archive."
+  },
+  "description": {
+    "en-US": "Tab Tide brings Arc's tab habits to Zen and Firefox.\n\n• Tabs you haven't used for an hour are unloaded. They stay where they are and reload fresh when you click them.\n• Pinned tabs you haven't used for 12 hours go back to their home page (the page they were on when you pinned them).\n• Unpinned tabs you haven't used for 12 hours are archived: closed and kept in a searchable list under the toolbar button, ready to reopen.\n\nAll three times can be changed or turned off.\n\nTabs are never touched while they're in front of you, playing audio, using your camera, microphone or screen, or in a split view you're looking at (Zen's or Firefox's). Firefox won't unload pages with unsaved changes, and those tabs are never reset either. Nothing is archived or reset during the first 12 hours after installing.\n\nTab Tide collects no data. Everything it keeps (settings, the archive, pinned tabs' home pages) stays in your browser.\n\nSource code and issues: https://github.com/zxkevinxz/tab-tide"
+  },
+  "categories": {
+    "firefox": [
+      "tabs"
+    ]
+  },
+  "homepage": {
+    "en-US": "https://github.com/zxkevinxz/tab-tide"
+  },
+  "support_url": {
+    "en-US": "https://github.com/zxkevinxz/tab-tide/issues"
+  },
+  "default_locale": "en-US",
+  "version": {
+    "license": "MIT"
+  }
+}
